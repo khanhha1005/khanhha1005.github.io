@@ -5,8 +5,8 @@
   "department": "Department of Computer Science and Information Engineering",
   "location": "Chiayi, Taiwan",
   "email": "khanhpvz3@gmail.com",
-  "photo": "assets/profile-placeholder.svg",
-  "photoAlt": "Illustrated initials placeholder; replace with a portrait photo",
+  "photo": "assets/profile.jpg",
+  "photoAlt": "Portrait of Cat Khanh Tran",
   "biography": "I am an M.S. student in Computer Science and Information Engineering at National Chung Cheng University, Taiwan, and a research assistant in the CIS Lab. My research focuses on quantum machine learning, especially hybrid quantum–classical learning, variational quantum circuits, and quantum graph neural networks. I am interested in parameter efficiency, trainability under hardware noise, and trustworthy deployment in secure networked systems.",
   "interests": [
     "Quantum machine learning",

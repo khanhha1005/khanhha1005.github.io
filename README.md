@@ -30,9 +30,9 @@ Edit the JSON files in `data/`:
 
 Keep the JSON valid (double-quoted strings and no trailing commas). For publications, add verified DOI or PDF URLs to the `doi` and `pdf` fields; their buttons appear automatically. BibTeX is generated from the publication metadata and can be copied from each entry.
 
-Replace `assets/profile-placeholder.svg` with a portrait you have permission to publish, then update `photo` and `photoAlt` in `data/profile.json`. Update the empty Google Scholar and ORCID URLs in the same file when available. Project illustrations are original decorative placeholders; replace them with appropriate project images if desired.
+The profile portrait is `assets/profile.jpg`; replace it and update `photo` and `photoAlt` in `data/profile.json` when needed. Update the empty Google Scholar and ORCID URLs in the same file when available. Project illustrations are original decorative placeholders; replace them with appropriate project images if desired.
 
-The CV is provided as a print-ready page at `cv.html`. Use its **Print / save as PDF** button and select **Save as PDF** in the browser's print dialog to create a PDF. Replace the page or add a current PDF and update the CV links in `index.html` when a downloadable PDF is available. The site does not claim publication DOI or PDF links that were not supplied.
+The downloadable CV is `assets/cat-khanh-tran-cv.pdf`, linked from the home and CV sections. Replace that file when updating the CV. The site does not claim publication DOI or paper PDF links that were not supplied.
 
 ## Deploy to GitHub Pages
 
