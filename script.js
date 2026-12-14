@@ -52,10 +52,7 @@ function renderProfile(profile) {
     placeholder.setAttribute("aria-label", `${social.label} link not provided`);
     return placeholder;
   };
-  $("#social-links").replaceChildren(...profile.social.map(makeSocialLink));
-  $("#hero-profile-links").replaceChildren(...profile.social
-    .filter((social) => ["Google Scholar", "ORCID"].includes(social.label))
-    .map(makeSocialLink));
+  $("#hero-profile-links").replaceChildren(...profile.social.map(makeSocialLink));
   const schema = {
     "@context": "https://schema.org",
     "@type": "Person",
