@@ -120,6 +120,10 @@ function renderPublications(publications) {
     }
     list.replaceChildren(...matches.map((item) => {
       const card = make("article", "publication-card");
+      const figure = make("img", "publication-figure");
+      figure.src = item.image;
+      figure.alt = item.imageAlt;
+      figure.loading = "lazy";
       const year = make("div", "publication-year");
       year.append(document.createTextNode(item.year), make("span", "publication-kind", item.type));
       const body = make("div");
@@ -160,7 +164,7 @@ function renderPublications(publications) {
         }
       });
       actions.append(bibtex);
-      card.append(year, body, actions);
+      card.append(figure, year, body, actions);
       return card;
     }));
   };

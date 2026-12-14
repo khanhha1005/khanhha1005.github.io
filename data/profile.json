@@ -16,8 +16,8 @@
     "Blockchain systems"
   ],
   "social": [
-    { "label": "Google Scholar", "url": "", "placeholder": true },
-    { "label": "ORCID", "url": "", "placeholder": true },
+    { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=uwQ4xfcAAAAJ&hl=en" },
+    { "label": "ORCID", "url": "https://orcid.org/0009-0008-4025-9160" },
     { "label": "GitHub", "url": "https://github.com/khanhha1005" },
     { "label": "LinkedIn", "url": "https://linkedin.com/in/catkhanh" }
   ]

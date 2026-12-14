@@ -28,9 +28,9 @@ Edit the JSON files in `data/`:
 | `awards.json` | Awards and honors |
 | `skills.json` | Skills and language details |
 
-Keep the JSON valid (double-quoted strings and no trailing commas). For publications, add verified DOI or PDF URLs to the `doi` and `pdf` fields; their buttons appear automatically. BibTeX is generated from the publication metadata and can be copied from each entry.
+Keep the JSON valid (double-quoted strings and no trailing commas). For publications, update `image` and `imageAlt` to show a paper figure, and add verified DOI or PDF URLs to the `doi` and `pdf` fields; their buttons appear automatically. BibTeX is generated from the publication metadata and can be copied from each entry.
 
-The profile portrait is `assets/profile.jpg`; replace it and update `photo` and `photoAlt` in `data/profile.json` when needed. Update the empty Google Scholar and ORCID URLs in the same file when available. Project illustrations are original decorative placeholders; replace them with appropriate project images if desired.
+The profile portrait is `assets/profile.jpg`; replace it and update `photo` and `photoAlt` in `data/profile.json` when needed. Google Scholar and ORCID profile URLs are configured in `data/profile.json`. Project illustrations are original decorative placeholders; replace them with appropriate project images if desired.
 
 The downloadable CV is `assets/cat-khanh-tran-cv.pdf`, linked from the home and CV sections. Replace that file when updating the CV. The site does not claim publication DOI or paper PDF links that were not supplied.
 

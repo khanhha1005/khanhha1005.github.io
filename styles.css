@@ -108,7 +108,8 @@ h2 { margin: 0; color: var(--navy-deep); font-size: clamp(30px, 4vw, 43px); font
 .select-control select { cursor: pointer; }
 .result-count { margin: 15px 0 5px; color: var(--muted); font-size: 12px; }
 .publication-list { border-top: 1px solid var(--line); }
-.publication-card { display: grid; grid-template-columns: 78px 1fr auto; gap: 25px; padding: 25px 0; border-bottom: 1px solid var(--line); }
+.publication-card { display: grid; grid-template-columns: 180px 72px minmax(0, 1fr) auto; align-items: start; gap: 20px; padding: 25px 0; border-bottom: 1px solid var(--line); }
+.publication-figure { display: block; width: 100%; max-height: 130px; height: auto; align-self: center; border: 1px solid var(--line); background: #fff; object-fit: contain; }
 .publication-year { padding-top: 4px; color: var(--blue); font-family: var(--font-display); font-size: 14px; font-weight: 700; }
 .publication-kind { display: block; margin-top: 5px; color: var(--muted); font-family: var(--font-body); font-size: 11px; font-weight: 400; }
 .publication-title { margin: 0 0 6px; color: var(--navy-deep); font-family: var(--font-display); font-size: 17px; font-weight: 600; line-height: 1.6; }
@@ -182,6 +183,8 @@ h2 { margin: 0; color: var(--navy-deep); font-size: clamp(30px, 4vw, 43px); font
   .section-heading { gap: 24px; }
   .timeline-layout { gap: 38px; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .publication-card { grid-template-columns: 140px 58px minmax(0, 1fr); gap: 16px; }
+  .publication-actions { grid-column: 3; }
 }
 
 @media (max-width: 600px) {
@@ -217,7 +220,9 @@ h2 { margin: 0; color: var(--navy-deep); font-size: clamp(30px, 4vw, 43px); font
   .search-control { flex-basis: 100%; }
   .select-control { flex: 1; }
   .select-control select { width: 100%; }
-  .publication-card { grid-template-columns: 48px 1fr; gap: 12px; }
+  .publication-card { grid-template-columns: 72px minmax(0, 1fr); gap: 12px 15px; }
+  .publication-figure { grid-column: 1; grid-row: 1 / span 2; max-height: 100px; }
+  .publication-year { grid-column: 2; grid-row: 1; }
   .publication-actions { grid-column: 2; }
   .publication-year { font-size: 13px; }
   .publication-title { font-size: 15px; }
