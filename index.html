@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f9fb">
+    <meta name="description" content="Academic portfolio of Cat Khanh Tran, a computer science master's student researching quantum machine learning, graph learning, and trustworthy AI.">
+    <meta name="author" content="Cat Khanh Tran">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cat Khanh Tran — Academic Portfolio">
+    <meta property="og:description" content="Research in quantum machine learning, graph learning, and trustworthy AI.">
+    <meta property="og:image" content="assets/profile-placeholder.svg">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://khanhha1005.github.io/">
+    <link rel="stylesheet" href="styles.css">
+    <title>Cat Khanh Tran — Academic Portfolio</title>
+    <script type="application/ld+json" id="person-schema"></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="nav-wrap">
+        <a class="wordmark" href="#home" aria-label="Cat Khanh Tran, home">CKT<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme">
+            <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.3 8.3 0 0 1 8.9 3.8 8.4 8.4 0 1 0 20.2 15.1Z"/></svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span><span id="position-line">Researcher · National Chung Cheng University</span></p>
+          <h1 id="profile-name">Cat Khanh Tran</h1>
+          <p class="hero-lede" id="hero-bio"></p>
+          <p class="hero-location" id="hero-location"></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#publications">Explore my research <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="cv.html" target="_blank" rel="noopener">View / print CV <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="interest-row" id="interest-tags" aria-label="Research interests"></div>
+        </div>
+        <aside class="hero-aside reveal" aria-label="Profile">
+          <div class="portrait-frame">
+            <img id="profile-photo" src="assets/profile-placeholder.svg" alt="Placeholder portrait for Cat Khanh Tran">
+            <span class="portrait-caption">Research · Learning · Systems</span>
+          </div>
+          <p class="aside-note">Currently exploring efficient quantum learning for secure, networked systems.</p>
+        </aside>
+      </section>
+
+      <section id="news" class="news-strip section-shell">
+        <div class="section-kicker"><span class="kicker-line"></span><span>Recent updates</span></div>
+        <div class="news-list" id="news-list"></div>
+      </section>
+
+      <section id="research" class="content-section section-shell">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">01 / Research</p><h2>Questions at the intersection<br class="desktop-break"> of learning and systems.</h2></div>
+          <p class="section-intro" id="research-intro"></p>
+        </div>
+        <div class="research-grid" id="research-grid"></div>
+      </section>
+
+      <section id="publications" class="content-section section-shell section-tinted">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">02 / Selected work</p><h2>Publications</h2></div>
+          <p class="section-intro">Peer-reviewed and accepted work. Use the filters to browse by type or year.</p>
+        </div>
+        <div class="publication-toolbar">
+          <label class="search-control"><span class="sr-only">Search publications</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="publication-search" type="search" placeholder="Search title, author, venue…" autocomplete="off"></label>
+          <label class="select-control"><span class="sr-only">Filter by publication type</span><select id="type-filter"><option value="all">All types</option><option value="journal">Journal</option><option value="conference">Conference</option></select></label>
+          <label class="select-control"><span class="sr-only">Filter by year</span><select id="year-filter"><option value="all">All years</option></select></label>
+        </div>
+        <p id="publication-count" class="result-count" aria-live="polite"></p>
+        <div id="publication-list" class="publication-list"></div>
+        <p class="content-note">Links are shown only when supplied in the CV or a verified project repository. DOI and paper PDF links are not available in the provided information.</p>
+      </section>
+
+      <section id="projects" class="content-section section-shell">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">03 / Applied research</p><h2>Projects</h2></div>
+          <p class="section-intro">A selection of research and applied work across quantum learning, blockchain, accessibility, and computer vision.</p>
+        </div>
+        <div id="project-grid" class="project-grid"></div>
+      </section>
+
+      <section id="experience" class="content-section section-shell section-tinted">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">04 / Background</p><h2>Education &amp; experience</h2></div>
+          <p class="section-intro">Academic training and research and industry experience.</p>
+        </div>
+        <div class="timeline-layout">
+          <div><h3 class="timeline-label">Education</h3><div id="education-list" class="timeline"></div></div>
+          <div><h3 class="timeline-label">Experience</h3><div id="experience-list" class="timeline"></div></div>
+        </div>
+      </section>
+
+      <section id="awards" class="content-section section-shell">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">05 / Recognition</p><h2>Awards &amp; honors</h2></div>
+        </div>
+        <div id="awards-list" class="awards-list"></div>
+      </section>
+
+      <section id="skills" class="content-section section-shell section-tinted">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">06 / Toolkit</p><h2>Skills &amp; languages</h2></div>
+          <p class="section-intro">Areas and methods documented in my academic and professional experience.</p>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </section>
+
+      <section id="cv" class="cv-band section-shell">
+        <div><p class="eyebrow">Curriculum vitae</p><h2>A fuller view of my background.</h2><p>For detailed education, experience, and publications, see the complete CV.</p></div>
+        <div class="cv-actions"><a class="button button-light" href="cv.html" target="_blank" rel="noopener">View CV <span aria-hidden="true">↗</span></a><a class="cv-download" href="cv.html" target="_blank" rel="noopener">Print / save as PDF ↓</a></div>
+      </section>
+
+      <section id="contact" class="content-section section-shell contact-section">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">07 / Contact</p><h2>Let’s get in touch.</h2></div>
+          <p class="section-intro">I welcome conversations about research collaboration, graduate opportunities, and quantum machine learning.</p>
+        </div>
+        <div class="contact-grid">
+          <a id="email-link" class="contact-email" href="mailto:khanhpvz3@gmail.com"></a>
+          <div id="social-links" class="social-links"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="wordmark" href="#home" aria-label="Back to top">CKT<span>.</span></a>
+      <p>© <span id="current-year"></span> <span id="footer-name">Cat Khanh Tran</span>. Built for the open web.</p>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </footer>
+    <noscript><p class="noscript-note">This portfolio needs JavaScript to load its editable content from JSON files. Please enable JavaScript in your browser.</p></noscript>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#edf1f4"/><stop offset="1" stop-color="#d9e3ea"/></linearGradient></defs>
+  <rect width="920" height="430" fill="url(#b)"/>
+  <g stroke="#b1c2d0" stroke-width="1"><path d="M90 95h740M90 155h740M90 215h740M90 275h740M90 335h740"/><path d="M150 80v275m115-275v275m115-275v275m115-275v275m115-275v275m115-275v275"/></g>
+  <path d="M98 307c84-44 133-122 208-105s97 75 172 49 97-124 169-99 103 62 183-16" fill="none" stroke="#153c64" stroke-width="7" stroke-linecap="round"/>
+  <path d="M98 328c105 8 122-59 216-53s115 62 200 39 111-61 190-45 90 23 126-8" fill="none" stroke="#bc9555" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <g fill="#153c64"><circle cx="306" cy="202" r="9"/><circle cx="478" cy="251" r="9"/><circle cx="647" cy="152" r="9"/><circle cx="830" cy="136" r="9"/></g>
+  <g fill="#153c64" font-family="Arial,sans-serif"><text x="64" y="64" font-size="14" letter-spacing="4" opacity=".7">REINFORCEMENT LEARNING</text><text x="64" y="107" font-size="27" font-weight="600">Adaptive decisions in market systems</text></g>
+</svg>

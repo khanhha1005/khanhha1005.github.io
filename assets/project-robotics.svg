@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430">
+  <defs><linearGradient id="d" x2="1" y2="1"><stop stop-color="#243b55"/><stop offset="1" stop-color="#405f79"/></linearGradient></defs>
+  <rect width="920" height="430" fill="url(#d)"/>
+  <g fill="none" stroke="#acc0d2" stroke-opacity=".18"><path d="M85 100h750M85 160h750M85 220h750M85 280h750M85 340h750"/><path d="M145 70v300m120-300v300m120-300v300m120-300v300m120-300v300m120-300v300"/></g>
+  <path d="m254 335 92-100 91 45 104-122 81 68 117-88" fill="none" stroke="#ddbd83" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f3f5f7" stroke="#172f49" stroke-width="5"><circle cx="346" cy="235" r="18"/><circle cx="437" cy="280" r="18"/><circle cx="541" cy="158" r="18"/><circle cx="622" cy="226" r="18"/><circle cx="739" cy="138" r="18"/></g>
+  <rect x="674" y="87" width="130" height="105" rx="4" fill="none" stroke="#76c1aa" stroke-width="3"/><path d="m695 169 27-38 20 24 19-30 20 44" fill="none" stroke="#76c1aa" stroke-width="3"/>
+  <g fill="#fff" font-family="Arial,sans-serif"><text x="64" y="65" font-size="14" letter-spacing="4" opacity=".65">COMPUTER VISION · ROBOTICS</text><text x="64" y="108" font-size="27" font-weight="600">One-stage robotic grasp detection</text></g>
+</svg>

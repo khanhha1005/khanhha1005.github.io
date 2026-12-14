@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">An abstract navy and blue portrait placeholder with the initials CKT.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#dfe8f1"/>
+      <stop offset="1" stop-color="#bdcddd"/>
+    </linearGradient>
+    <linearGradient id="shape" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#174b78"/>
+      <stop offset="1" stop-color="#0e2c4e"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="620" fill="url(#bg)"/>
+  <circle cx="410" cy="120" r="140" fill="#fff" opacity=".22"/>
+  <path d="M83 620c18-126 77-194 177-194s160 68 177 194" fill="url(#shape)"/>
+  <circle cx="260" cy="250" r="106" fill="#e9d8c8"/>
+  <path d="M151 258c-7-101 45-151 112-151 73 0 119 45 110 144-23-23-49-40-77-51-36 33-84 50-145 58Z" fill="#1d293c"/>
+  <path d="M180 248c12 7 28 11 46 11m67 0c18 0 34-4 46-11" fill="none" stroke="#573f38" stroke-linecap="round" stroke-width="5"/>
+  <path d="M238 317c13 10 31 10 44 0" fill="none" stroke="#9e655a" stroke-linecap="round" stroke-width="5"/>
+  <text x="260" y="540" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="6" text-anchor="middle">CKT</text>
+</svg>

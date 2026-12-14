@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430">
+  <defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#102c4d"/><stop offset="1" stop-color="#244f75"/></linearGradient></defs>
+  <rect width="920" height="430" fill="url(#a)"/>
+  <g fill="none" stroke="#c6d8e9" stroke-opacity=".35"><path d="M120 210h650M120 270h650M120 330h650"/><path d="M210 155v220m130-220v220m130-220v220m130-220v220m130-220v220"/></g>
+  <g fill="none" stroke="#dfbd7d" stroke-width="4"><path d="M120 210h90v60h130v-60h130v60h130v-60h170"/><path d="M120 270h90v60h130v-60h260v60h170"/></g>
+  <g fill="#e8f0f8" stroke="#7798b6" stroke-width="3"><circle cx="210" cy="210" r="12"/><circle cx="340" cy="270" r="12"/><circle cx="470" cy="210" r="12"/><circle cx="600" cy="270" r="12"/><circle cx="730" cy="210" r="12"/></g>
+  <g fill="#fff" font-family="Arial,sans-serif"><text x="64" y="74" font-size="14" letter-spacing="4" opacity=".65">QUANTUM GRAPH LEARNING</text><text x="64" y="115" font-size="27" font-weight="600">Efficient models for secure systems</text></g>
+  <g fill="#dfbd7d"><circle cx="804" cy="130" r="5"/><circle cx="834" cy="158" r="5"/><circle cx="804" cy="186" r="5"/><circle cx="774" cy="158" r="5"/></g>
+</svg>

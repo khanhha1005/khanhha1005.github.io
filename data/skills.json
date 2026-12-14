@@ -1,0 +1,18 @@
+[
+  {
+    "category": "Research areas",
+    "items": ["Quantum machine learning", "Quantum graph learning", "Blockchain security", "Computer vision"]
+  },
+  {
+    "category": "Methods",
+    "items": ["Hybrid quantum–classical models", "Variational quantum circuits", "Graph neural networks", "Deep reinforcement learning"]
+  },
+  {
+    "category": "Applications",
+    "items": ["Smart-contract vulnerability detection", "Automated market makers", "Sign-language recognition", "Robotic grasp detection"]
+  },
+  {
+    "category": "Language",
+    "items": ["English · IELTS 7.5 (L 8.0, R 8.5, W 6.5, S 6.0)"]
+  }
+]

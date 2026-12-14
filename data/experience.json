@@ -1,0 +1,54 @@
+[
+  {
+    "role": "Research Assistant",
+    "organization": "CIS Lab, National Chung Cheng University",
+    "location": "Chiayi, Taiwan",
+    "dates": "Aug 2024–present",
+    "advisor": "Advisor: Prof. Van-Linh Nguyen",
+    "highlights": [
+      "Design parameter-efficient hybrid quantum–classical graph models for smart-contract vulnerability detection.",
+      "Study trainability and regularization under hardware noise using gradient-based pruning and adaptive dropout on quantum gates."
+    ]
+  },
+  {
+    "role": "Research Assistant",
+    "organization": "Taiwan Sign Language Center, National Chung Cheng University",
+    "location": "Chiayi, Taiwan",
+    "dates": "May 2026–present",
+    "advisor": "Supervisor: Prof. Chien-Hung Lin",
+    "highlights": [
+      "Develop computer-vision models for Taiwan Sign Language recognition from video."
+    ]
+  },
+  {
+    "role": "Data Scientist",
+    "organization": "Swell Network",
+    "location": "Australia · Remote",
+    "dates": "Nov 2024–Nov 2026",
+    "advisor": "",
+    "highlights": [
+      "Formulated automated market maker fee selection as a Markov Decision Process and trained a Dueling Deep Q-Network agent.",
+      "Built and launched on-chain yield and liquidity strategies across HyperEVM, Base, and Ethereum."
+    ]
+  },
+  {
+    "role": "Research Assistant",
+    "organization": "Computer Vision Research Lab, International Research Center for AI",
+    "location": "Vietnam",
+    "dates": "Sep 2022–Sep 2023",
+    "advisor": "",
+    "highlights": [
+      "Developed Grasp-YOLOv8, a one-stage robotic grasp detector."
+    ]
+  },
+  {
+    "role": "Data Scientist",
+    "organization": "DNSE Securities",
+    "location": "Vietnam",
+    "dates": "Sep 2023–Jun 2024",
+    "advisor": "",
+    "highlights": [
+      "Built machine-learning trading suggestions and real-time market-analysis systems for the ENSA chatbot in the Entrade X app."
+    ]
+  }
+]

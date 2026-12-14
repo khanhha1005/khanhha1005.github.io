@@ -1,0 +1,23 @@
+[
+  {
+    "degree": "M.S. in Computer Science and Information Engineering",
+    "institution": "National Chung Cheng University (CCU)",
+    "location": "Chiayi, Taiwan",
+    "dates": "2025–2027 (expected)",
+    "details": ["GPA: 93.5/100 · Top 10%"]
+  },
+  {
+    "degree": "B.S. in Data Science and Artificial Intelligence",
+    "institution": "Hanoi University of Science and Technology (HUST)",
+    "location": "Vietnam",
+    "dates": "2020–2024",
+    "details": ["GPA: 3.44/4.0 · Very Good"]
+  },
+  {
+    "degree": "High School Diploma, Specialized in Physics",
+    "institution": "Lam Son High School for the Gifted",
+    "location": "Vietnam",
+    "dates": "2017–2020",
+    "details": []
+  }
+]

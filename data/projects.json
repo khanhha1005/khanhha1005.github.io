@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Quantum graph learning for blockchain security",
+    "category": "Quantum machine learning",
+    "year": "2024–present",
+    "description": "Designing parameter-efficient hybrid quantum–classical graph models for smart-contract vulnerability detection. The CV reports approximately 2K trainable parameters and approximately 126× fewer parameters than a classical graph detector.",
+    "image": "assets/project-quantum.svg",
+    "imageAlt": "Abstract illustration of a quantum circuit connected to a graph",
+    "github": "https://github.com/khanhha1005/HQGC-Hybrid-Quantum-Classical-Graph-Convolutional-Network",
+    "githubLabel": "View project repository"
+  },
+  {
+    "title": "Dynamic fee control for automated market makers",
+    "category": "Reinforcement learning",
+    "year": "2024–2026",
+    "description": "Formulated AMM fee selection as a Markov Decision Process and trained a Dueling Deep Q-Network agent. The CV reports +22.7% fee revenue and +21.2% swap-volume capture over static baselines.",
+    "image": "assets/project-markets.svg",
+    "imageAlt": "Abstract illustration of market curves and an optimization path",
+    "github": "https://github.com/khanhha1005/Reinforcement-Learning-Dynamic-Fee-in-AMMs",
+    "githubLabel": "View project repository"
+  },
+  {
+    "title": "Taiwan Sign Language recognition",
+    "category": "Computer vision · Accessibility",
+    "year": "2026–present",
+    "description": "Developing video-based computer-vision models for Taiwan Sign Language recognition to support accessible communication for the Deaf community.",
+    "image": "assets/project-sign-language.svg",
+    "imageAlt": "Abstract hands and motion marks representing sign language",
+    "github": "",
+    "githubLabel": ""
+  },
+  {
+    "title": "One-stage robotic grasp detection",
+    "category": "Computer vision · Robotics",
+    "year": "2022–2023",
+    "description": "Developed Grasp-YOLOv8, a one-stage robotic grasp detector. The CV reports 98.9% accuracy on Cornell and 91.9% on CIM900 at 23.8 FPS.",
+    "image": "assets/project-robotics.svg",
+    "imageAlt": "Abstract robotic arm and object-detection frame",
+    "github": "https://github.com/khanhha1005/RobotGraspDetection_KSE_IEEE",
+    "githubLabel": "View project repository"
+  }
+]

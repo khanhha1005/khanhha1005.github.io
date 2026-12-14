@@ -1,0 +1,17 @@
+{
+  "intro": "My work asks how learning systems can become more efficient, robust, and useful in real-world settings. I combine quantum and classical machine learning with graph methods, optimization, and application-driven evaluation.",
+  "topics": [
+    {
+      "title": "Quantum machine learning",
+      "description": "Hybrid quantum–classical models and variational circuits, with an emphasis on parameter efficiency and trainability under hardware noise."
+    },
+    {
+      "title": "Graph learning for security",
+      "description": "Quantum graph convolution and attention models for vulnerability detection in blockchain-based energy transaction systems."
+    },
+    {
+      "title": "Learning in networked systems",
+      "description": "Reinforcement learning for fee selection in automated market makers, alongside computer vision for accessible sign-language recognition."
+    }
+  ]
+}
