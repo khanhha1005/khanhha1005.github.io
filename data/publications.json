@@ -12,8 +12,7 @@
     "imageAlt": "Blockchain energy transaction security architecture from the paper",
     "bibtexKey": "tran2026quantum",
     "bibtexType": "article",
-    "venueField": "journal",
-    "note": "The CV lists this work as accepted in 2026."
+    "venueField": "journal"
   },
   {
     "id": "parameter-efficient-qgat",
@@ -28,8 +27,7 @@
     "imageAlt": "Quantum graph attention network architecture from the paper",
     "bibtexKey": "tran2026parameter",
     "bibtexType": "inproceedings",
-    "venueField": "booktitle",
-    "note": "Listed in the CV as an IEEE GLOBECOM 2026 paper."
+    "venueField": "booktitle"
   },
   {
     "id": "dynamic-fee-control",
@@ -44,8 +42,7 @@
     "imageAlt": "Event-driven dual-pool fee-control framework from the paper",
     "bibtexKey": "tran2026dynamic",
     "bibtexType": "inproceedings",
-    "venueField": "booktitle",
-    "note": "The CV notes an 18% acceptance rate."
+    "venueField": "booktitle"
   },
   {
     "id": "detached-pq",
