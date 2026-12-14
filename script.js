@@ -204,13 +204,39 @@ function renderProjects(projects) {
 function renderTimeline(target, items, isExperience = false) {
   $(target).replaceChildren(...items.map((item) => {
     const entry = make("article", "timeline-item");
-    entry.append(make("p", "timeline-date", item.dates), make("h3", "", isExperience ? item.role : item.degree), make("p", "timeline-org", `${isExperience ? item.organization : item.institution}${item.advisor ? ` · ${item.advisor}` : ""}`));
+    entry.append(make("p", "timeline-date", item.dates), make("h3", "", isExperience ? item.role : item.degree));
+    const organization = make("p", "timeline-org");
+    if (isExperience && item.organizationUrl) {
+      const link = make("a", "", item.organization);
+      link.href = item.organizationUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      organization.append(link);
+    } else {
+      organization.append(document.createTextNode(isExperience ? item.organization : item.institution));
+    }
+    const organizationDetails = [item.employmentType, item.advisor].filter(Boolean);
+    if (organizationDetails.length) {
+      organization.append(document.createTextNode(` · ${organizationDetails.join(" · ")}`));
+    }
+    entry.append(organization);
     if (item.location) entry.append(make("p", "timeline-location", item.location));
     const details = isExperience ? item.highlights : item.details;
     if (details && details.length) {
       const list = make("ul");
       details.forEach((detail) => list.append(make("li", "", detail)));
       entry.append(list);
+    }
+    if (isExperience && item.links?.length) {
+      const links = make("div", "timeline-links");
+      item.links.forEach((itemLink) => {
+        const link = make("a", "", itemLink.label);
+        link.href = itemLink.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        links.append(link);
+      });
+      entry.append(links);
     }
     return entry;
   }));

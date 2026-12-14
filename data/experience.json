@@ -22,13 +22,27 @@
   },
   {
     "role": "Data Scientist",
-    "organization": "Swell Network",
+    "organization": "Liquid Labs",
+    "organizationUrl": "https://www.linkedin.com/company/liquidlabsio/people/",
+    "employmentType": "Full-time",
     "location": "Australia · Remote",
-    "dates": "Nov 2024–Nov 2026",
+    "dates": "Nov 2024–Nov 2026 · 2 yrs 1 mo",
     "advisor": "",
     "highlights": [
-      "Formulated automated market maker fee selection as a Markov Decision Process and trained a Dueling Deep Q-Network agent.",
-      "Built and launched on-chain yield and liquidity strategies across HyperEVM, Base, and Ethereum."
+      "Built a real-time machine-learning model to predict optimal utilization rates and maximize yield-farming strategies for the HyperEVM Lending Protocol.",
+      "Developed and launched the hwUSD stable-vault strategy on Hyperwave Protocol, allocating stablecoins across lending protocols on HyperEVM, Base, and Ethereum.",
+      "Developed reinforcement-learning methods for dynamic fee adjustments to improve trading efficiency and swap rates on decentralized-finance platforms.",
+      "Designed and conducted extensive backtesting to evaluate liquidity-provision strategies under varying market conditions."
+    ],
+    "links": [
+      {
+        "label": "Analytics Dashboard · Hype USDT0 LP",
+        "url": "https://dune.com/ck1005/hype-usdt0-lp"
+      },
+      {
+        "label": "Analytics Dashboard · NFT",
+        "url": "https://dune.com/catkhanh/table-of-nft"
+      }
     ]
   },
   {
