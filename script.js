@@ -17,6 +17,60 @@ const make = (tag, className, text) => {
   if (text !== undefined) element.textContent = text;
   return element;
 };
+const svgElement = (name, attributes = {}) => {
+  const element = document.createElementNS("http://www.w3.org/2000/svg", name);
+  Object.entries(attributes).forEach(([key, value]) => element.setAttribute(key, value));
+  return element;
+};
+
+function makeSocialIcon(label) {
+  const icon = svgElement("svg", {
+    class: `social-icon social-icon-${label.toLowerCase().replaceAll(" ", "-")}`,
+    viewBox: "0 0 24 24",
+    "aria-hidden": "true",
+    focusable: "false"
+  });
+
+  if (label === "Google Scholar") {
+    icon.append(svgElement("path", {
+      d: "M2 9 12 3l10 6-10 6L2 9Zm4 3.3v4.1c3.6 2.4 8.4 2.4 12 0v-4.1l-6 3.6-6-3.6Z",
+      fill: "#4285f4"
+    }));
+  } else if (label === "ORCID") {
+    icon.append(svgElement("circle", { cx: "12", cy: "12", r: "11", fill: "#a6ce39" }));
+    const text = svgElement("text", {
+      x: "12",
+      y: "16",
+      "text-anchor": "middle",
+      "font-family": "Arial, sans-serif",
+      "font-size": "11",
+      "font-weight": "700",
+      fill: "#fff"
+    });
+    text.textContent = "iD";
+    icon.append(text);
+  } else if (label === "GitHub") {
+    icon.append(svgElement("path", {
+      d: "M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.52-3.8-1.52-.5-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.64 1.23 3.28.94.1-.73.39-1.23.71-1.51-2.5-.28-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.1-2.98 0 0 .95-.3 3.1 1.16a10.7 10.7 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.98.72.79 1.15 1.8 1.15 3.03 0 4.33-2.63 5.29-5.14 5.56.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z",
+      fill: "#24292f"
+    }));
+  } else if (label === "LinkedIn") {
+    icon.append(svgElement("rect", { width: "24", height: "24", rx: "3", fill: "#0a66c2" }));
+    const text = svgElement("text", {
+      x: "12",
+      y: "18",
+      "text-anchor": "middle",
+      "font-family": "Arial, sans-serif",
+      "font-size": "17",
+      "font-weight": "700",
+      fill: "#fff"
+    });
+    text.textContent = "in";
+    icon.append(text);
+  }
+
+  return icon;
+}
 
 async function loadData() {
   const pairs = await Promise.all(DATA_FILES.map(async (name) => {
@@ -42,7 +96,8 @@ function renderProfile(profile) {
   email.textContent = profile.email;
   const makeSocialLink = (social) => {
     if (social.url) {
-      const link = make("a", "social-link", social.label);
+      const link = make("a", "social-link");
+      link.append(makeSocialIcon(social.label), document.createTextNode(social.label));
       link.href = social.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";

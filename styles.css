@@ -164,7 +164,8 @@ h2 { margin: 0; color: var(--navy-deep); font-size: clamp(30px, 4vw, 43px); font
 .contact-grid { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding-top: 29px; border-top: 1px solid var(--line); }
 .contact-email { color: var(--navy-deep); font-family: var(--font-display); font-size: clamp(18px, 3vw, 25px); font-weight: 600; letter-spacing: -.04em; text-decoration: none; }
 .social-links { display: flex; flex-wrap: wrap; gap: 10px; }
-.social-link { padding: 8px 11px; border: 1px solid var(--line); color: var(--ink-soft); font-size: 14px; text-decoration: none; }
+.social-link { display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; border: 1px solid var(--line); color: var(--ink-soft); font-size: 14px; text-decoration: none; }
+.social-icon { display: block; width: 20px; height: 20px; flex: 0 0 20px; }
 .social-link:hover { border-color: var(--blue); color: var(--blue); }
 .social-link.is-placeholder { color: var(--muted); cursor: default; }
 .site-footer { display: flex; min-height: 83px; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); }
