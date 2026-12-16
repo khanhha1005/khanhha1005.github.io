@@ -21,14 +21,14 @@ Edit the JSON files in `data/`:
 | `profile.json` | Name, position, affiliation, biography, location, interests, and social links |
 | `news.json` | Recent updates |
 | `research.json` | Research overview and topics |
-| `publications.json` | Publication metadata, author lists, venue, year, DOI, PDF, and BibTeX fields |
+| `publications.json` | Publication metadata, author lists, venue, year, paper links, figures, DOI, and PDF |
 | `projects.json` | Project descriptions, images, dates, and repository links |
 | `education.json` | Education history |
 | `experience.json` | Research and industry experience |
 | `awards.json` | Awards and honors |
 | `skills.json` | Skills and language details |
 
-Keep the JSON valid (double-quoted strings and no trailing commas). For publications, update `image` and `imageAlt` to show a paper figure, and add verified DOI or PDF URLs to the `doi` and `pdf` fields; their buttons appear automatically. BibTeX is generated from the publication metadata and can be copied from each entry.
+Keep the JSON valid (double-quoted strings and no trailing commas). For publications, update `image` and `imageAlt` to show a paper figure, and add verified links to the `paper`, `doi`, and `pdf` fields; their buttons appear automatically.
 
 The profile portrait is `assets/profile.jpg`; replace it and update `photo` and `photoAlt` in `data/profile.json` when needed. Google Scholar and ORCID profile URLs are configured in `data/profile.json`. Project illustrations are original decorative placeholders; replace them with appropriate project images if desired.
 
@@ -47,6 +47,6 @@ This site uses relative asset and data URLs and works from the repository root o
 
 - Mobile navigation, responsive layouts, and accessible landmark/heading structure
 - Light/dark theme toggle with saved preference
-- Searchable publications with type and year filters and generated BibTeX
+- Searchable publications with type and year filters and paper links
 - Reduced-motion support and subtle scroll reveals
 - Open Graph metadata and Schema.org `Person` structured data

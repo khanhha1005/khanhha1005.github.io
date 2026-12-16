@@ -5,14 +5,12 @@
     "year": 2026,
     "title": "Quantum-assisted Security Vulnerability Detection in Blockchain-based Energy Transaction Models",
     "authors": ["Cat Khanh Tran", "Van-Duc Nguyen", "Van-Linh Nguyen", "Zerihun Huruy Negash", "Vu Nguyen Ha", "Abdulrezzak Zekiye", "Ozan S. Bankaoglu", "Oznur Ozkasap", "Quoc-Viet Pham"],
-    "venue": "IEEE Network · Accepted · SCI, Q1",
+    "venue": "IEEE Network · SCI, Q1",
     "doi": "",
     "pdf": "",
+    "paper": "https://ieeexplore.ieee.org/document/11845912",
     "image": "assets/publications/quantum-blockchain-security.png",
-    "imageAlt": "Blockchain energy transaction security architecture from the paper",
-    "bibtexKey": "tran2026quantum",
-    "bibtexType": "article",
-    "venueField": "journal"
+    "imageAlt": "Blockchain energy transaction security architecture from the paper"
   },
   {
     "id": "parameter-efficient-qgat",
@@ -24,10 +22,7 @@
     "doi": "",
     "pdf": "",
     "image": "assets/publications/parameter-efficient-qgat.png",
-    "imageAlt": "Quantum graph attention network architecture from the paper",
-    "bibtexKey": "tran2026parameter",
-    "bibtexType": "inproceedings",
-    "venueField": "booktitle"
+    "imageAlt": "Quantum graph attention network architecture from the paper"
   },
   {
     "id": "dynamic-fee-control",
@@ -38,11 +33,9 @@
     "venue": "2026 IEEE International Conference on Blockchain and Cryptocurrency (ICBC) · Brisbane, Australia",
     "doi": "",
     "pdf": "",
+    "paper": "https://ieeexplore.ieee.org/document/11575547",
     "image": "assets/publications/dynamic-fee-control.png",
-    "imageAlt": "Event-driven dual-pool fee-control framework from the paper",
-    "bibtexKey": "tran2026dynamic",
-    "bibtexType": "inproceedings",
-    "venueField": "booktitle"
+    "imageAlt": "Event-driven dual-pool fee-control framework from the paper"
   },
   {
     "id": "detached-pq",
@@ -53,11 +46,9 @@
     "venue": "2026 IEEE International Conference on Blockchain and Cryptocurrency (ICBC) · Brisbane, Australia",
     "doi": "",
     "pdf": "",
+    "paper": "https://ieeexplore.ieee.org/abstract/document/11575557",
     "image": "assets/publications/detached-pq.png",
     "imageAlt": "Detached-PQ wallet, validator, and archive framework from the paper",
-    "bibtexKey": "nguyen2026detachedpq",
-    "bibtexType": "inproceedings",
-    "venueField": "booktitle",
     "note": ""
   },
   {
@@ -69,11 +60,9 @@
     "venue": "IEEE International Conference on Communications (ICC 2025) · Montreal, Canada · pp. 2394–2399",
     "doi": "",
     "pdf": "",
+    "paper": "https://ieeexplore.ieee.org/document/11161668",
     "image": "assets/publications/q-drop.png",
     "imageAlt": "Q-Drop statistical pruning and dynamic dropout workflow from the paper",
-    "bibtexKey": "nguyen2025qdrop",
-    "bibtexType": "inproceedings",
-    "venueField": "booktitle",
     "note": ""
   },
   {
@@ -85,11 +74,9 @@
     "venue": "2023 15th International Conference on Knowledge and Systems Engineering (KSE) · pp. 1–6",
     "doi": "",
     "pdf": "",
+    "paper": "https://ieeexplore.ieee.org/document/10299454",
     "image": "assets/publications/robotic-grasp-detection.png",
     "imageAlt": "Robotic grasp detection results on pallet objects from the paper",
-    "bibtexKey": "nguyen2023grasp",
-    "bibtexType": "inproceedings",
-    "venueField": "booktitle",
     "note": ""
   }
 ]

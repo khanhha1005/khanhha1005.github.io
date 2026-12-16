@@ -140,19 +140,6 @@ function renderResearch(research) {
   }));
 }
 
-function publicationBibtex(item) {
-  const lines = [
-    `@${item.bibtexType}{${item.bibtexKey},`,
-    `  title = {${item.title}},`,
-    `  author = {${item.authors.join(" and ")}},`,
-    `  year = {${item.year}},`,
-    `  ${item.venueField} = {${item.venue}}${item.doi ? "," : ""}`
-  ];
-  if (item.doi) lines.push(`  doi = {${item.doi}}`);
-  lines.push("}");
-  return lines.join("\n");
-}
-
 function publicationMatches(item, query) {
   const text = [item.title, item.authors.join(" "), item.venue, item.year].join(" ").toLowerCase();
   const type = $("#type-filter").value;
@@ -207,19 +194,13 @@ function renderPublications(publications) {
         pdf.rel = "noopener noreferrer";
         actions.append(pdf);
       }
-      const bibtex = make("button", "small-action", "BibTeX");
-      bibtex.type = "button";
-      bibtex.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(publicationBibtex(item));
-          bibtex.textContent = "Copied";
-          window.setTimeout(() => { bibtex.textContent = "BibTeX"; }, 1400);
-        } catch (error) {
-          const text = publicationBibtex(item);
-          window.prompt("Copy this BibTeX citation:", text);
-        }
-      });
-      actions.append(bibtex);
+      if (item.paper) {
+        const paper = make("a", "small-action", "Paper");
+        paper.href = item.paper;
+        paper.target = "_blank";
+        paper.rel = "noopener noreferrer";
+        actions.append(paper);
+      }
       card.append(figure, year, body, actions);
       return card;
     }));
